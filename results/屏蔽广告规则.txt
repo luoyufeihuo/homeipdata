@@ -29,3 +29,24 @@ DOMAIN,t.adbiding.cn,REJECT
 DOMAIN,mat.adbiding.cn,REJECT
 DOMAIN,ana.masky.biddingx.com,REJECT
 
+
+[Rule]
+
+# ===== 豆瓣开屏广告接口 =====
+URL-REGEX,^https?://api\.douban\.com/v2/app_ads/splash_show,REJECT
+URL-REGEX,^https?://api\.douban\.com/v2/app_ads/splash_preload,REJECT
+URL-REGEX,^https?://api\.douban\.com/v2/app_ads/splash_statistics,REJECT
+
+# ===== 豆瓣广告跳转 =====
+URL-REGEX,^https?://erebor\.douban\.com/redirect/,REJECT
+
+# ===== 淘宝广告点击跳转 =====
+DOMAIN,s.click.taobao.com,REJECT
+
+# ===== 快手广告素材 =====
+DOMAIN,p4-lm.adukwai.com,REJECT
+
+# ===== QQ音乐广告接口（独立测试）=====
+DOMAIN,ad.tencentmusic.com,REJECT
+DOMAIN,tmead.y.qq.com,REJECT
+
