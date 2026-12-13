@@ -10,3 +10,22 @@ DOMAIN,clickdsp.meituan.com,REJECT
 
 # ===== 广告竞价服务器 =====
 DOMAIN,bid.adx.adzuan.com,REJECT
+
+[Rule]
+# 百度网盘广告竞价
+DOMAIN,adsbid.leadmoad.com,REJECT
+DOMAIN,ads-bid.leadmoad.com,REJECT
+DOMAIN,adxbid.leadmoad.com,REJECT
+
+# 广告请求
+DOMAIN,s.funlinkads.com,REJECT
+DOMAIN,t.funlinkads.com,REJECT
+
+# 广告竞价
+DOMAIN,bid-adx2.vlion.cn,REJECT
+
+# 广告统计
+DOMAIN,t.adbiding.cn,REJECT
+DOMAIN,mat.adbiding.cn,REJECT
+DOMAIN,ana.masky.biddingx.com,REJECT
+
